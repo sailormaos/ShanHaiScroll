@@ -1,0 +1,42 @@
+# Workspaces, local credentials, backups and exports
+.shanhai/
+.backups/
+.workbuddy/
+.env
+.env.*
+!.env.example
+secrets.json
+workspace.json
+preferences.json
+*.bak
+*.pem
+*.key
+*.log
+*.epub
+*.docx
+backups/
+exports/
+
+# Local model stores and weights
+OllamaModels/
+.ollama/
+models/
+*.gguf
+*.safetensors
+*.onnx
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.ggml
+
+# Dependencies, caches and portable builds
+node_modules/
+dist/
+runtime/
+*.exe
+*.zip
+*.7z
+.cache/
+.DS_Store
+Thumbs.db

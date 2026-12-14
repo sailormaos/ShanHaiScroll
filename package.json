@@ -1,0 +1,14 @@
+{
+  "name": "shanhai-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "build:launcher": "powershell -NoProfile -ExecutionPolicy Bypass -File launcher/build-launcher.ps1",
+    "pack:portable": "powershell -NoProfile -ExecutionPolicy Bypass -File launcher/pack-portable.ps1",
+    "check": "node --check server.mjs && node --check app.js && node --check views.js && node --check data.js && node --check ui.js && node --check maps.js && node --check forms.js && node --check stories.js && node --check model-settings.js && node --check chapter-elements.js && node --check world-guide.js && node --check avatar-store.js && node --check mcp-presets.js && node --check character-minds.js && node --check voice-butler.js && node --check book-market.js && node --check deai-engine.js && node --check export-center.js && node --check memory-recall.js"
+  },
+  "engines": { "node": ">=20" }
+}
